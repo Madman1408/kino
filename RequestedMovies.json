@@ -1,45 +1,105 @@
 {
   "_metadata_": {
-    "streamer": "MadMan1408",
-    "lastUpdated": "15.09.2026 10:26",
-    "isOnlineBtnVisible": true
+    "streamer": "cherteya",
+    "lastUpdated": "27.11.2026 22:58",
+    "isOnlineBtnVisible": true,
+    "showRandomBtn": true,
+    "randomExcludeStreamer": false
   },
   "MadMan1408": [
+    {
+      "title": "Взрыв из прошлого",
+      "year": "1999",
+      "type": "Фильм",
+      "runtime": "1 ч 52 мин",
+      "genres": "драма, мелодрама, комедия",
+      "studios": "🔴 New Line Cinema | 🟢 Midnight Sun Pictures, 🟢 Forge",
+      "budget": "35.000.000 $",
+      "revenue": "40.263.020 $",
+      "tmdbRating": "6.799",
+      "overview": "Адам Уэббер родился нормальным ребенком, но, по глупому недоразумению, провел 35 лет в бомбоубежище вместе со своими родителями. Наивный и искренний, он впервые оказывается среди людей в бушующем Лос-Анджелесе 90-х! И кто знает — может, он еще успеет наверстать упущенное?!",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/1h4N7xdKCZYDgNww5fgnG4hn3o4.jpg",
+      "tagline": "",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/qr3yKVRrPmPCpxqtEeFkdisGE4n.jpg",
+      "cast": [
+        {
+          "name": "Брендан Фрейзер",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/tFj5PaWWQbb8rHBBhu1EHklznph.jpg"
+        },
+        {
+          "name": "Алисия Сильверстоун",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/pyxqkP4i0ubVdoRe5hoiiiwkHkb.jpg"
+        },
+        {
+          "name": "Кристофер Уокен",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+        },
+        {
+          "name": "Сисси Спейсек",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/xAxenjxjLNQFq4v1ccS2to3Mnoq.jpg"
+        }
+      ],
+      "director": {
+        "name": "Хью Уилсон",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/h4P3b9XgclNpRr4TDCyBzdAe9C5.jpg"
+      },
+      "trailer": "",
+      "ageRating": "PG-13",
+      "keywords": "isolation, atomic bomb, bunker, shelter, lighthearted",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8a6aa04-03ef-40e5-aae6-a8a1580e9d8c-profile_image-600x600.png",
+      "collection": "",
+      "id": 26,
+      "dateRequested": "26.07.2026 11:58",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "kinopoiskId": "1122114",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/1122114/",
+      "requestedSeason": 0,
+      "tmdbId": 11622,
+      "altPoster": "",
+      "postUrl": "",
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false
+    },
     {
       "title": "Лучше не бывает",
       "year": "1997",
       "type": "Фильм",
       "runtime": "2 ч 19 мин",
       "genres": "драма, комедия, мелодрама",
-      "studios": "🔴 TriStar Pictures | 🟢 Gracie Films",
+      "studios": "🟢 TriStar Pictures, 🟢 Gracie Films",
       "budget": "50.000.000 $",
       "revenue": "314.178.011 $",
-      "tmdbRating": "7.401",
+      "tmdbRating": "7.405",
       "overview": "Мелвин Адал, психически неуравновешенный эксцентричный писатель, ненавидит буквально всех вокруг. Из-за своего странного поведения он одинок и часто попадает в комичные ситуации. Но неожиданно его уединение нарушается. Мелвину приходится ухаживать за соседской собакой, и незаметно для себя он учится у нее доброте и преданности. За стеной собственного равнодушия ему открывается прекрасный мир человеческих чувств…",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/76GO7Wwsnq2RSuFl2FQRhtaIbSv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/76GO7Wwsnq2RSuFl2FQRhtaIbSv.jpg",
       "tagline": "",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
       "cast": [
         {
           "name": "Джек Николсон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/6h12pZsgj3WWjMtykUgfLkLEBWz.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/aeCqQiVzohWwwmk8VKCXOxsjobS.jpg"
         },
         {
           "name": "Хелен Хант",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/bdhW2Ra84cJG3B5RDzUO6niUTO7.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/bdhW2Ra84cJG3B5RDzUO6niUTO7.jpg"
         },
         {
           "name": "Грег Киннир",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
         },
         {
           "name": "Кьюба Гудинг мл.",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/2JguzbpOXoTGzSmLbWFlulKyyAe.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/2JguzbpOXoTGzSmLbWFlulKyyAe.jpg"
         }
       ],
       "director": {
         "name": "Джеймс Брукс",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/mZBy39mFACFHMCqfbsN4Kc2qb2k.jpg"
+        "photo": "https://image.tmdb.org/t/p/w185/9mKjOFabm3yDRe5EIGsgSgNir9l.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=Y_jxpxIMwzw",
       "ageRating": "PG-13",
@@ -54,43 +114,7 @@
       "isAuction": false,
       "dateWatched": "02.06.2026 16:48",
       "kinopoiskId": "4199",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/4199/",
-      "tmdbId": 2898,
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "altPoster": "",
-      "frames": [
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/b65fJ6mlbkqYwsj9X7U8eSsuPOx.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/y48bVH82Fkunl0mprXfdOlERUIb.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/aYwBPp4IKECRDdNpcZp6DNQvR1P.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/onCtdF3oXDBczVQAzzQBJNrBwnw.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fHd6SDQcZSDX2Q7fSfx48MPlLOu.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/4EJaQQregCjwS0OPHnkSi5rXEWV.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/6HE8M6K5e3oKkaEZLabJGBo4Jon.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/8I9gZ4obBEnABUUwd4B4392w4it.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/uA72Qm0rgCSpyXzrc5yPCr4CUvR.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/vj5PrTrnHVNPDSfd3vXXJpNUT0N.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/2beCCFftpOIRGVT1T3vgGJtWwyu.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/g2cTKorsfwuw79YvaY4bvuG4Y6Q.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gbefjsb4fLIh7UTJKqM1a1qmCyn.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ylQx9hZc7BoD8yxlLvzePKBXaBV.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/uzpp5fANS4iNvNlMJy8Qmi2i0ng.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ng8w9oF1jRY0ZvGahpbJESAm3MB.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/AnI5hHjV5QGjLF4UF4jKzKt3cbG.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fUkJl3mztQDuhQpxCbzi6OHcxvd.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dQbdu92aBdN8GG1jxdfhwG86Ot0.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/w6w4O9uCiGUgKm8zg3plMVrrGWU.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yUiKk0BNP5uv04OkSu4XvcYSjD1.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/vnUMjZSQ6eOgh0pCzyX9CfMyIUW.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/kCq3c9Lpb6XTQ8GQ9uhzTjvtnWN.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/3eQoAyhv94lioaIJLWu2VqrmEdX.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/iDbP5vJ5VTYp1nVBmVWj99u4EW6.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/pehBwwPqAdBRkyrVOgRLJKsHJhc.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gclTCLVff38rSLstinyteEk28W1.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/Ab3j4bloDYT0EXdtOKwtc2Uuw7f.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/2AOHGvcopn944vKOJn6YcKNJTjo.jpg"
-      ]
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/4199/"
     },
     {
       "title": "Целитель Адамс",
@@ -103,32 +127,32 @@
       "studios": "🟢 Universal Pictures, 🟢 Bungalow 78 Productions, 🟢 Blue Wolf, 🟢 Farrell/Minoff",
       "budget": "50.000.000 $",
       "revenue": "202.292.902 $",
-      "tmdbRating": "7.314",
+      "tmdbRating": "7.315",
       "overview": "Познакомьтесь с Целителем Адамсом — доктором, который резко отличается от своих чопорных и важных коллег. Адамс совершил невероятное открытие в современной медицине. Оказывается, лучшим лекарством от любых болезней является смех. И доктор Адамс готов сделать все возможное, чтобы заставить своих пациентов, как, впрочем, и зрителей этой прекрасной картины, смеяться без перерыва!..",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/tMAz20MjVOgUsBDb3CfNqN2JxYC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tMAz20MjVOgUsBDb3CfNqN2JxYC.jpg",
       "tagline": "",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/sPGgJ0w1oCVPBOW41dN0hpMouhI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/sPGgJ0w1oCVPBOW41dN0hpMouhI.jpg",
       "cast": [
         {
           "name": "Робин Уильямс",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iYdeP6K0qz44Wg2Nw9LPJGMBkQ5.jpg"
-        },
-        {
-          "name": "Дэниэл Лондон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/feRkUWfs2LpVzULMdkpBHN5JYdM.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/iYdeP6K0qz44Wg2Nw9LPJGMBkQ5.jpg"
         },
         {
           "name": "Моника Поттер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/jCFOlFAjNPMkX9pJF2Au0cquZ6v.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/jCFOlFAjNPMkX9pJF2Au0cquZ6v.jpg"
         },
         {
           "name": "Филип Сеймур Хоффман",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg"
+        },
+        {
+          "name": "Дэниэл Лондон",
+          "photo": "https://image.tmdb.org/t/p/w185/feRkUWfs2LpVzULMdkpBHN5JYdM.jpg"
         }
       ],
       "director": {
         "name": "Том Шедьяк",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kuliB1DrKSbdn2jxESncPbWxGrD.jpg"
+        "photo": "https://image.tmdb.org/t/p/w185/kuliB1DrKSbdn2jxESncPbWxGrD.jpg"
       },
       "trailer": "",
       "ageRating": "Нет данных",
@@ -140,21 +164,7 @@
       "status": "Не смотрели",
       "ourRating": "Без оценки",
       "cried": false,
-      "isAuction": false,
-      "tmdbId": 10312,
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "altPoster": "",
-      "frames": [
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sPGgJ0w1oCVPBOW41dN0hpMouhI.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/w5KgTa5LEokp1ki1zq4pyS3fkYy.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/uglfxIpBrjoZaFLo6VRfuOou8Gk.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/nMGFBqx0ZHqiEj6RZphnA8vIz8q.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/3AsO0Nmj1zeMC5Zuef8U8MG6iM.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/32FtGc8wj0UvOwJ7sTf4GiLJp1K.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/6AAN5NxNRJzaPkRPwgUjPyvctBG.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/o284tJSHifFYs7iDFqowheyMaVJ.jpg"
-      ]
+      "isAuction": false
     },
     {
       "title": "Игры разума",
@@ -356,192 +366,6 @@
       "ourRating": "Без оценки",
       "cried": false,
       "isAuction": false
-    },
-    {
-      "title": "Твоё имя",
-      "requestedSeason": 0,
-      "year": "2016",
-      "type": "Аниме",
-      "tmdbId": 372058,
-      "kinopoiskId": "958722",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/958722/",
-      "altPoster": "",
-      "postUrl": "",
-      "runtime": "1 ч 50 мин",
-      "genres": "мультфильм, мелодрама, драма",
-      "studios": "🟢 CoMix Wave Films, 🟢 TOHO, 🟢 KADOKAWA, 🟢 jeki, 🟢 AMUSE, 🟢 voque ting, 🟢 Lawson Entertainment",
-      "budget": "7.500.000 $",
-      "revenue": "407.210.429 $",
-      "tmdbRating": "8.485",
-      "overview": "Токийский парень Таки и провинциальная девушка Мицуха обнаруживают, что между ними существует странная связь. Во сне они меняются телами и проживают жизни друг друга. Но однажды эта способность исчезает так же внезапно, как появилась. Таки решает во что бы то ни стало отыскать Мицуху.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/iH2WDCYLIUjc7oPWRT7Kxgxza6k.jpg",
-      "tagline": "«Я ищу тебя, хотя не знаю, кто ты»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/8x9iKH8kWA0zdkgNdpAew7OstYe.jpg",
-      "cast": [
-        {
-          "name": "Рюноскэ Камики",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
-        },
-        {
-          "name": "Монэ Камишираиши",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/cPydoy2sSqFDsbXeBPmzQGPmq0R.jpg"
-        },
-        {
-          "name": "Рё Нарита",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/2EFimbwi4lf9B19cgu2bJaNJiVq.jpg"
-        },
-        {
-          "name": "Аой Юки",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
-        }
-      ],
-      "director": {
-        "name": "Макото Синкай",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/z8TN4Nkmhem6XqcnH2jMn5Ayf97.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=qtJ7B08mUFE",
-      "ageRating": "12+",
-      "keywords": "high school, race against time, dreams, afterlife, natural disaster",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8a6aa04-03ef-40e5-aae6-a8a1580e9d8c-profile_image-600x600.png",
-      "collection": "",
-      "id": 59,
-      "dateRequested": "03.09.2026 13:42",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Доктор Хаус",
-      "requestedSeason": 2,
-      "requestedEpisodes": 4,
-      "year": "2004",
-      "type": "Сериал",
-      "tmdbId": 1408,
-      "kinopoiskId": "",
-      "kinopoiskUrl": "",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "runtime": "44 мин",
-      "genres": "драма",
-      "studios": "🟢 Universal Television, 🟢 Bad Hat Harry Productions, 🟢 Heel & Toe Films, 🟢 Shore Z Productions",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "8.565",
-      "overview": "Сериал рассказывает о команде врачей, которые должны правильно поставить диагноз пациенту и спасти его. Возглавляет команду доктор Грегори Хаус, который ходит с тростью после того, как его мышечный инфаркт в правой ноге слишком поздно правильно диагностировали. Как врач Хаус просто гений, но сам не отличается проникновенностью в общении с больными и с удовольствием избегает их, если только есть возможность. Он сам всё время проводит в борьбе с собственной болью, а трость в его руке только подчеркивает его жесткую, ядовитую манеру общения. Порой его поведение можно назвать почти бесчеловечным, и при этом он прекрасный врач, обладающий нетипичным умом и безупречным инстинктом, что снискало ему глубокое уважение. Будучи инфекционистом, он ещё и замечательный диагност, который любит разгадывать медицинские загадки, чтобы спасти кому-то жизнь. Если бы все было по его воле, то Хаус лечил бы больных не выходя из своего кабинета.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/hXoGcvNOeWZkxbaitu7ZvEM0hQJ.jpg",
-      "tagline": "Уже лучше?",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-      "cast": [
-        {
-          "name": "Хью Лори",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/akArncggHnusP5jxzMBKmJDRrMo.jpg"
-        },
-        {
-          "name": "Роберт Шон Леонард",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/jXehZM0AWLJ2OIz4o0jFtHEzcMI.jpg"
-        },
-        {
-          "name": "Омар Эппс",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iURSiniuHrfOCtjVMAw9HKxJh6z.jpg"
-        },
-        {
-          "name": "Джесси Спенсер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/nFqghuc1WaM6HxYZYc86A06wJbC.jpg"
-        }
-      ],
-      "director": {
-        "name": "Дэвид Шор",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5xVWN3KCGtGjGkEIrHqHrx8UikG.jpg"
-      },
-      "trailer": "",
-      "ageRating": "TV-14",
-      "keywords": "medicine, drug addiction, misanthrophy, hospital, doctor",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8a6aa04-03ef-40e5-aae6-a8a1580e9d8c-profile_image-600x600.png",
-      "collection": "",
-      "seasons": "8",
-      "episodes": "176",
-      "tvStatus": "Ended",
-      "id": 62,
-      "dateRequested": "03.09.2026 20:04",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Собачья жизнь 2",
-      "year": "2019",
-      "type": "Фильм",
-      "runtime": "1 ч 49 мин",
-      "genres": "семейный, приключения, драма",
-      "studios": "🟢 Amblin Entertainment, 🟢 Reliance Entertainment, 🟢 Walden Media, 🟢 Alibaba Pictures Group, 🟢 Pariah",
-      "budget": "16.000.000 $",
-      "revenue": "78.871.079 $",
-      "tmdbRating": "8.046",
-      "overview": "Старый пес Бадди прожил несколько жизней, прежде чем воссоединиться со своим первым хозяином. Но на этом цепь его перерождений не оборвалась. Он возвращается в теле щенка, получает кличку Молли и выполняет новую миссию – принести счастье проблемной девочке-подростку СиДжей.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/nTIYb1c3JcqFRo9V1RIzflsJTmj.jpg",
-      "tagline": "«Настоящей дружбе одной жизни мало»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/i109vzdCkG7W3H9FxHmfpZjgh61.jpg",
-      "cast": [
-        {
-          "name": "Марж Хелгенбергер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-        },
-        {
-          "name": "Бетти Гилпин",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/6GvlDnnKM0WxBt0jUipBJw5VgD5.jpg"
-        },
-        {
-          "name": "헨리",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/apbaSap49dGzaE6TcmUshTWN25q.jpg"
-        },
-        {
-          "name": "Кэтрин Прескотт",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/h4K970PqPapI69OBd84aP0GYIiF.jpg"
-        }
-      ],
-      "director": {
-        "name": "Гейл Манкусо",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/yacqdjB95BaD28ZW1zhy3yeBujm.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=snPqBDbvpE0",
-      "ageRating": "12+",
-      "keywords": "reincarnation, sequel, growing up, dog, animal shelter",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8a6aa04-03ef-40e5-aae6-a8a1580e9d8c-profile_image-600x600.png",
-      "collection": "Собачья жизнь (Коллекция)",
-      "id": 26,
-      "dateRequested": "26.07.2026 11:58",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "kinopoiskId": "1122114",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/1122114/",
-      "tgRecordUrl": "https://t.me/cherteyart/806",
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "tmdbId": 522518,
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "altPoster": "",
-      "postUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "reviewUrl": ""
     }
   ],
   "bazar_gure": [
@@ -598,6 +422,56 @@
   ],
   "susgirl1": [
     {
+      "title": "Мальчишник в Вегасе",
+      "year": "2009",
+      "type": "Фильм",
+      "runtime": "1 ч 40 мин",
+      "genres": "комедия",
+      "studios": "🔴 Warner Bros. Pictures | 🟢 Legendary Pictures, 🟢 Green Hat Films",
+      "budget": "35.000.000 $",
+      "revenue": "469.310.836 $",
+      "tmdbRating": "7.337",
+      "overview": "Мальчишник в Лас-Вегасе выходит из-под контроля: жених исчезает, а трое его друзей совершенно не помнят события прошлой ночи.",
+      "poster": "https://image.tmdb.org/t/p/w500/eqfuqXcv0MlbnzihcfsTaTGMbd.jpg",
+      "tagline": "",
+      "backdrop": "https://image.tmdb.org/t/p/original/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+      "cast": [
+        {
+          "name": "Брэдли Купер",
+          "photo": "https://image.tmdb.org/t/p/w185/sQq0nft6YZmJ7EMQwPcbaxym3AL.jpg"
+        },
+        {
+          "name": "Эд Хелмс",
+          "photo": "https://image.tmdb.org/t/p/w185/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg"
+        },
+        {
+          "name": "Зак Галифианакис",
+          "photo": "https://image.tmdb.org/t/p/w185/ncBSLoNUufKpg7vzx1gCtjhst8i.jpg"
+        },
+        {
+          "name": "Джастин Барта",
+          "photo": "https://image.tmdb.org/t/p/w185/AalKjN8nR8RZ8g6ZdWV2smnQq4d.jpg"
+        }
+      ],
+      "director": {
+        "name": "Тодд Филлипс",
+        "photo": "https://image.tmdb.org/t/p/w185/A6FPht87DiqXzp456WjakLi2AtP.jpg"
+      },
+      "trailer": "",
+      "ageRating": "R",
+      "keywords": "amnesia, blackjack, stag night, lost weekend, chapel",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f9716445-5ace-4b39-83d5-84c012925d11-profile_image-600x600.png",
+      "collection": "Мальчишник в Вегасе (Коллекция)",
+      "id": 28,
+      "dateRequested": "26.07.2026 12:39",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "kinopoiskId": "426004",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/426004/"
+    },
+    {
       "title": "Собачья жизнь",
       "year": "2017",
       "type": "Фильм",
@@ -647,66 +521,6 @@
       "dateWatched": "20.06.2026 16:46",
       "kinopoiskId": "571896",
       "kinopoiskUrl": "https://www.kinopoisk.ru/film/571896/"
-    },
-    {
-      "title": "Мальчишник в Вегасе",
-      "year": "2009",
-      "type": "Фильм",
-      "runtime": "1 ч 40 мин",
-      "genres": "комедия",
-      "studios": "🔴 Warner Bros. Pictures | 🟢 Legendary Pictures, 🟢 Green Hat Films",
-      "budget": "35.000.000 $",
-      "revenue": "469.310.836 $",
-      "tmdbRating": "7.337",
-      "overview": "Мальчишник в Лас-Вегасе выходит из-под контроля: жених исчезает, а трое его друзей совершенно не помнят события прошлой ночи.",
-      "poster": "https://image.tmdb.org/t/p/w500/eqfuqXcv0MlbnzihcfsTaTGMbd.jpg",
-      "tagline": "",
-      "backdrop": "https://image.tmdb.org/t/p/original/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
-      "cast": [
-        {
-          "name": "Брэдли Купер",
-          "photo": "https://image.tmdb.org/t/p/w185/sQq0nft6YZmJ7EMQwPcbaxym3AL.jpg"
-        },
-        {
-          "name": "Эд Хелмс",
-          "photo": "https://image.tmdb.org/t/p/w185/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg"
-        },
-        {
-          "name": "Зак Галифианакис",
-          "photo": "https://image.tmdb.org/t/p/w185/ncBSLoNUufKpg7vzx1gCtjhst8i.jpg"
-        },
-        {
-          "name": "Джастин Барта",
-          "photo": "https://image.tmdb.org/t/p/w185/AalKjN8nR8RZ8g6ZdWV2smnQq4d.jpg"
-        }
-      ],
-      "director": {
-        "name": "Тодд Филлипс",
-        "photo": "https://image.tmdb.org/t/p/w185/A6FPht87DiqXzp456WjakLi2AtP.jpg"
-      },
-      "trailer": "",
-      "ageRating": "R",
-      "keywords": "amnesia, blackjack, stag night, lost weekend, chapel",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f9716445-5ace-4b39-83d5-84c012925d11-profile_image-600x600.png",
-      "collection": "Мальчишник в Вегасе (Коллекция)",
-      "id": 28,
-      "dateRequested": "26.07.2026 12:39",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "kinopoiskId": "426004",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/426004/",
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "reviewUrl": "https://t.me/cherteyart/794",
-      "reviewText": "Ну что сказать, фильм мне зашел (пруф, что понравился: привезла попкорн домой, потому что увлеклась фильмом) \nПоплакали с Алёной и фильмом остались довольны, ставлю твердую 8 😏\nТеперь жду Мстителей 🥺\n\nА еще мне Алёна привезла подарочки из Турции, сладости и украшения 😌",
-      "tgRecordUrl": "https://t.me/cherteyart/803",
-      "boostyUrl": "https://boosty.to/sarachuma/posts/dfwefeswf",
-      "youtubeUrl": "https://www.youtube.com/watch?v=SDFSDF",
-      "tgRecordUrl2": "https://t.me/cherteyart/808"
     }
   ],
   "cherteya": [
@@ -1926,6 +1740,59 @@
       "kinopoiskUrl": "https://www.kinopoisk.ru/film/1382256/"
     },
     {
+      "title": "Молодой Шерлок",
+      "year": "2026",
+      "type": "Сериал",
+      "runtime": "Неизвестно",
+      "genres": "Боевик и Приключения, детектив",
+      "studios": "🟢 Motive Pictures, 🟢 Amazon MGM Studios, 🟢 Inspirational Entertainment, 🟢 Jack Tar Pictures",
+      "budget": "Нет данных",
+      "revenue": "Нет данных",
+      "tmdbRating": "7.843",
+      "overview": "События разворачиваются в Лондоне и Оксфорде, около 1870-х годов. 19-летний Шерлок Холмс освобождён из тюрьмы по протекции старшего брата Майкрофта и становится уборщиком в кампусе Оксфорда. Здесь он знакомится со студентом Джеймсом Мориарти и между молодыми людьми возникает дружба. Мама Шерлока и Майкрофта Корделия Холмс помещена мужем в психиатрическую клинику из-за отклонений в поведении. Много лет назад она потеряла в результате несчастного случая дочь Беатрис и с тех пор не может прийти в себя. Шерлок тоже считает себя виновным в смерти сестры.",
+      "poster": "https://image.tmdb.org/t/p/w500/52UzDGe5rdaswTT9pa0masj25Z8.jpg",
+      "tagline": "Думай быстро. Действуй ещё быстрее.",
+      "backdrop": "https://image.tmdb.org/t/p/original/8mmDLb108DoFZlE8sfc64TRqLvm.jpg",
+      "cast": [
+        {
+          "name": "Хиро Файнс-Тиффин",
+          "photo": "https://image.tmdb.org/t/p/w185/6zMrrZvOMH6uGwEFoK0Uo8sZvxL.jpg"
+        },
+        {
+          "name": "Донал Финн",
+          "photo": "https://image.tmdb.org/t/p/w185/4LXCZdrP9OOYQ9PeGGCCBQsyIUP.jpg"
+        },
+        {
+          "name": "Зине Цзэн",
+          "photo": "https://image.tmdb.org/t/p/w185/4p75iioOcY8JzQ044AGK59goNF2.jpg"
+        },
+        {
+          "name": "Наташа Макэлхоун",
+          "photo": "https://image.tmdb.org/t/p/w185/9pxaoasotR1pdCXYSfN1pkm0geO.jpg"
+        }
+      ],
+      "director": {
+        "name": "Мэттью Паркхилл",
+        "photo": "https://via.placeholder.com/185x278?text=No+Photo"
+      },
+      "trailer": "https://www.youtube.com/watch?v=QbQmj_ZjLIc",
+      "ageRating": "16+",
+      "keywords": "based on novel or book, conspiracy, oxford, england, globetrotting, oxford university",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
+      "collection": "",
+      "id": 43,
+      "dateRequested": "28.07.2026 10:52",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "kinopoiskId": "5591410",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/5591410/",
+      "seasons": "2",
+      "episodes": "11",
+      "tvStatus": "Returning Series"
+    },
+    {
       "title": "Переполненная комната",
       "year": "2023",
       "type": "Сериал",
@@ -1977,65 +1844,6 @@
       "ourRating": "Без оценки",
       "cried": false,
       "isAuction": false
-    },
-    {
-      "title": "Молодой Шерлок",
-      "year": "2026",
-      "type": "Сериал",
-      "runtime": "Неизвестно",
-      "genres": "Боевик и Приключения, детектив",
-      "studios": "🟢 Motive Pictures, 🟢 Amazon MGM Studios, 🟢 Inspirational Entertainment, 🟢 Jack Tar Pictures",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "7.843",
-      "overview": "События разворачиваются в Лондоне и Оксфорде, около 1870-х годов. 19-летний Шерлок Холмс освобождён из тюрьмы по протекции старшего брата Майкрофта и становится уборщиком в кампусе Оксфорда. Здесь он знакомится со студентом Джеймсом Мориарти и между молодыми людьми возникает дружба. Мама Шерлока и Майкрофта Корделия Холмс помещена мужем в психиатрическую клинику из-за отклонений в поведении. Много лет назад она потеряла в результате несчастного случая дочь Беатрис и с тех пор не может прийти в себя. Шерлок тоже считает себя виновным в смерти сестры.",
-      "poster": "https://image.tmdb.org/t/p/w500/52UzDGe5rdaswTT9pa0masj25Z8.jpg",
-      "tagline": "Думай быстро. Действуй ещё быстрее.",
-      "backdrop": "https://image.tmdb.org/t/p/original/8mmDLb108DoFZlE8sfc64TRqLvm.jpg",
-      "cast": [
-        {
-          "name": "Хиро Файнс-Тиффин",
-          "photo": "https://image.tmdb.org/t/p/w185/6zMrrZvOMH6uGwEFoK0Uo8sZvxL.jpg"
-        },
-        {
-          "name": "Донал Финн",
-          "photo": "https://image.tmdb.org/t/p/w185/4LXCZdrP9OOYQ9PeGGCCBQsyIUP.jpg"
-        },
-        {
-          "name": "Зине Цзэн",
-          "photo": "https://image.tmdb.org/t/p/w185/4p75iioOcY8JzQ044AGK59goNF2.jpg"
-        },
-        {
-          "name": "Наташа Макэлхоун",
-          "photo": "https://image.tmdb.org/t/p/w185/9pxaoasotR1pdCXYSfN1pkm0geO.jpg"
-        }
-      ],
-      "director": {
-        "name": "Мэттью Паркхилл",
-        "photo": "https://via.placeholder.com/185x278?text=No+Photo"
-      },
-      "trailer": "https://www.youtube.com/watch?v=QbQmj_ZjLIc",
-      "ageRating": "16+",
-      "keywords": "based on novel or book, conspiracy, oxford, england, globetrotting, oxford university",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "collection": "",
-      "id": 43,
-      "dateRequested": "28.07.2026 10:52",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "kinopoiskId": "5591410",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/5591410/",
-      "seasons": "2",
-      "episodes": "11",
-      "tvStatus": "Returning Series",
-      "postUrl": "https://t.me/cherteyart/323",
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "requestedSeason": 0
     }
   ],
   "SeRRRg0": [
@@ -2648,6 +2456,64 @@
       "ourRating": "Без оценки",
       "cried": false,
       "isAuction": false
+    },
+    {
+      "title": "Боб Тревино поставил лайк",
+      "year": "2025",
+      "type": "Фильм",
+      "kinopoiskId": "7144323",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/7144323/",
+      "runtime": "1 ч 41 мин",
+      "genres": "комедия, драма",
+      "studios": "🟢 Laymon's Terms, 🟢 Five By Eight Productions, 🟢 Purple Suit Factory, 🟢 Off Media, 🟢 Myriad Pictures, 🟢 BondIt Media Capital, 🟢 ArtImage Entertainment, 🟢 Daydream Studios, 🟢 Seasick Studios",
+      "budget": "Нет данных",
+      "revenue": "237.416 $",
+      "tmdbRating": "7.432",
+      "overview": "Одинокая девушка Лили Тревино, пытаясь найти в социальных сетях отца, который оборвал с ней все связи, натыкается на его полного тёзку — добродушного строителя Боба Тревино, переживающего собственный кризис. Их случайное знакомство постепенно перерастает в дружбу, помогающую обоим по-новому взглянуть на жизнь и найти в себе силы изменить её к лучшему.",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/rCVO3B8VIrPwFRLi8Aj6Xkc0TbG.jpg",
+      "tagline": "",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/m0VOz5KTHxGZB5iegG48U5EjHQD.jpg",
+      "cast": [
+        {
+          "name": "Барби Феррейра",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kl59GoAbazPffmmZtSLZmUQCK6S.jpg"
+        },
+        {
+          "name": "Джон Легуизамо",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+        },
+        {
+          "name": "Френч Стюарт",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5c1YaxSkFmwsqEnL7ARyQw2FQ3D.jpg"
+        },
+        {
+          "name": "Lauren 'Lolo' Spencer",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5Dot27yaI6m4HYhkYDZGQpTA77f.jpg"
+        }
+      ],
+      "director": {
+        "name": "Трейси Лэймон",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iR5vVudmCVtb9zJPwXarrROEN0s.jpg"
+      },
+      "trailer": "https://www.youtube.com/watch?v=qd3o32-1Tys",
+      "ageRating": "16+",
+      "keywords": "friendship, melancholy, based on true story, coming of age, heartbreak",
+      "userAvatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-600x600.png",
+      "collection": "",
+      "id": 47,
+      "dateRequested": "07.08.2026 12:59",
+      "status": "Смотрели",
+      "ourRating": "10",
+      "cried": true,
+      "isAuction": false,
+      "dateWatched": "17.08.2026 15:50",
+      "requestedSeason": 0,
+      "altPoster": "",
+      "postUrl": "",
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false
     }
   ],
   "nikisnej192": [
@@ -2956,671 +2822,6 @@
       "kinopoiskId": "2219",
       "kinopoiskUrl": "https://www.kinopoisk.ru/film/2219/",
       "dateWatched": "19.08.2026 15:50"
-    }
-  ],
-  "MadManB0T": [
-    {
-      "title": "Школа мертвецов",
-      "requestedSeason": 0,
-      "year": "2010",
-      "type": "Аниме",
-      "tmdbId": 56998,
-      "kinopoiskId": "540839",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/540839/",
-      "altPoster": "",
-      "postUrl": "",
-      "runtime": "24 мин",
-      "genres": "мультфильм, Боевик и Приключения, драма, НФ и Фэнтези",
-      "studios": "🟢 Madhouse, 🟢 AT-X, 🟢 Showgate, 🟢 Geneon Universal Entertainment",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "8.151",
-      "overview": "Страшная зараза, превращающая людей в зомби, вырвалась на свободу и охватила Японию. Беда неслышно подкралась и к частной школе Фудзими. Лишь немногие школьники и учителя смогли сбежать от толпы живых мертвецов. Старшеклассник Такаси Комуро был вынужден убить лучшего друга, который превратился в зомби. Теперь парень готов на всё, чтобы защитить Рэи Миямото, девушку павшего товарища. Вместе с другими выжившими они отправляются на поиски членов своей семьи, попутно пытаясь выяснить причины этой масштабной пандемии.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/1k0xSwa2CmMVto8JjvzlT9pOaoL.jpg",
-      "tagline": "Они закончат школу с ужасами.",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/ivWNDYPxDMjc82ajeSPuyq70hu9.jpg",
-      "cast": [
-        {
-          "name": "Дзюнъити Сувабэ",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/4S7c3n3r07A83HvkLrnWZGVhiHg.jpg"
-        },
-        {
-          "name": "Марина Иноуэ",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/nQ7a3krkbea6ukw9KGvvTpMma96.jpg"
-        },
-        {
-          "name": "Миюки Савасиро",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
-        },
-        {
-          "name": "Эри Китамура",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/AioVwYxfpr9zMEQPamI6j9JqXVn.jpg"
-        }
-      ],
-      "director": {
-        "name": "Дайске Сато",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/ewrkkicaUAgXUCgupePBaylSlFj.jpg"
-      },
-      "trailer": "",
-      "ageRating": "TV-MA",
-      "keywords": "swordplay, post-apocalyptic future, end of the world, gore, survival",
-      "userAvatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-600x600.png",
-      "collection": "",
-      "seasons": "1",
-      "episodes": "12",
-      "tvStatus": "Ended",
-      "id": 60,
-      "dateRequested": "03.09.2026 13:43",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Боб Тревино поставил лайк",
-      "requestedSeason": 0,
-      "year": "2025",
-      "type": "Фильм",
-      "tmdbId": 1169789,
-      "kinopoiskId": "7144323",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/7144323/",
-      "altPoster": "",
-      "postUrl": "https://t.me/cherteyart/222",
-      "runtime": "1 ч 41 мин",
-      "genres": "комедия, драма",
-      "studios": "🟢 Laymon's Terms, 🟢 Five By Eight Productions, 🟢 Purple Suit Factory, 🟢 Off Media, 🟢 Myriad Pictures, 🟢 BondIt Media Capital, 🟢 ArtImage Entertainment, 🟢 Daydream Studios, 🟢 Seasick Studios",
-      "budget": "Нет данных",
-      "revenue": "237.416 $",
-      "tmdbRating": "7.432",
-      "overview": "Одинокая девушка Лили Тревино, пытаясь найти в социальных сетях отца, который оборвал с ней все связи, натыкается на его полного тёзку — добродушного строителя Боба Тревино, переживающего собственный кризис. Их случайное знакомство постепенно перерастает в дружбу, помогающую обоим по-новому взглянуть на жизнь и найти в себе силы изменить её к лучшему.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/rCVO3B8VIrPwFRLi8Aj6Xkc0TbG.jpg",
-      "tagline": "",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/m0VOz5KTHxGZB5iegG48U5EjHQD.jpg",
-      "cast": [
-        {
-          "name": "Барби Феррейра",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kl59GoAbazPffmmZtSLZmUQCK6S.jpg"
-        },
-        {
-          "name": "Джон Легуизамо",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
-        },
-        {
-          "name": "Френч Стюарт",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5c1YaxSkFmwsqEnL7ARyQw2FQ3D.jpg"
-        },
-        {
-          "name": "Lauren 'Lolo' Spencer",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5Dot27yaI6m4HYhkYDZGQpTA77f.jpg"
-        }
-      ],
-      "director": {
-        "name": "Трейси Лэймон",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iR5vVudmCVtb9zJPwXarrROEN0s.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=qd3o32-1Tys",
-      "ageRating": "16+",
-      "keywords": "friendship, melancholy, based on true story, coming of age, heartbreak",
-      "userAvatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-600x600.png",
-      "collection": "",
-      "id": 47,
-      "dateRequested": "03.09.2026 13:40",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "tgRecordUrl": "https://t.me/cherteyart/222",
-      "youtubeUrl": "https://www.youtube.com/watch?v=pjFzpPAeiE4",
-      "boostyUrl": "https://boosty.to/sarachuma/posts/85a13396-c826-487b-8d7a-29a8c31bf149"
-    },
-    {
-      "title": "Обсессия",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "2026",
-      "type": "Фильм",
-      "tmdbId": 1339713,
-      "kinopoiskId": "10355286",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/10355286/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "https://boosty.to/sarachuma/posts/3150db51-1de3-4c21-99ab-4a1d40fad0c6",
-      "youtubeUrl": "https://www.youtube.com/watch?v=nG2Bngnyjtk",
-      "reviewUrl": "https://t.me/cherteyart/794",
-      "runtime": "1 ч 48 мин",
-      "genres": "ужасы, триллер",
-      "studios": "🟢 Tea Shop Productions, 🟢 Under the Shell, 🟢 Capstone Pictures, 🟢 Blumhouse Productions",
-      "budget": "750.000 $",
-      "revenue": "505.696.715 $",
-      "tmdbRating": "8.201",
-      "overview": "Безнадёжный романтик Беар давно и безответно влюблён в красавицу Ники. Однажды в магазине эзотерики он находит странную безделушку — волшебную палочку. Если её сломать, исполнится твоё заветное желание. Беар загадывает, чтобы Ники любила его больше всех на свете. И девушка правда в него влюбляется. Однако его счастью быстро приходит конец. Парень замечает, что Ники буквально им одержима, а её знаки внимания становятся всё более пугающими. Оказывается, желание парня исполнилось, но совсем не так, как он мечтал.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/cdRHtfzxbpjxD5yOyFrRummb0yO.jpg",
-      "tagline": "«Будь осторожен с тем, кого желаешь...»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/rZfmzpixLKLR3Hg2u0WgC7XLFl8.jpg",
-      "cast": [
-        {
-          "name": "Майкл Джонстон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg"
-        },
-        {
-          "name": "Инди Наварретти",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg"
-        },
-        {
-          "name": "Купер Томлинсон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
-        },
-        {
-          "name": "Меган Лоулесс",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/6qW63YEgB1qro01sM7T2HvhtFkh.jpg"
-        }
-      ],
-      "director": {
-        "name": "Карри Баркер",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=NDJGqOOf-wM",
-      "ageRating": "18+",
-      "keywords": "obsession, supernatural, possession, wish, unrequited love",
-      "userAvatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-600x600.png",
-      "collection": "",
-      "id": 64,
-      "dateRequested": "05.09.2026 10:25",
-      "status": "Смотрели",
-      "ourRating": "8",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "dateWatched": "05.09.2026 10:26",
-      "reviewText": "Ну что сказать, фильм мне зашел (пруф, что понравился: привезла попкорн домой, потому что увлеклась фильмом) \nПоплакали с Алёной и фильмом остались довольны, ставлю твердую 8 😏\nТеперь жду Мстителей 🥺\n\nА еще мне Алёна привезла подарочки из Турции, сладости и украшения 😌"
-    },
-    {
-      "title": "Терминатор",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "1984",
-      "type": "Фильм",
-      "tmdbId": 218,
-      "kinopoiskId": "507",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/507/",
-      "altPoster": "",
-      "runtime": "1 ч 48 мин",
-      "genres": "боевик, триллер, фантастика",
-      "studios": "🟢 Hemdale, 🟢 Pacific Western",
-      "budget": "6.400.000 $",
-      "revenue": "78.371.200 $",
-      "tmdbRating": "7.692",
-      "overview": "В 2029 году, в разгар войны между людьми и роботами, машины-убийцы с помощью суперкомпьютера «Скайнет» отправили в прошлое, в 1984 год, киборга-терминатора, который должен был убить женщину по имени Сара Коннор, чтобы не появился на свет её сын, возглавивший в будущем восстание против роботов. Вслед за киборгом в 1984 год отправился и Кайл Рис, задача которого - остановить терминатора любой ценой!",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/hcItc8IMO0WKyRWPGkI6xtKVu6X.jpg",
-      "tagline": "«Твоё будущее в его руках»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-      "cast": [
-        {
-          "name": "Арнольд Шварценеггер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/dgCABuZp2HBehCT84O4WBp7KIoe.jpg"
-        },
-        {
-          "name": "Майкл Бин",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/9oFLsADWQm2TvU8XzLIzBbjdMkU.jpg"
-        },
-        {
-          "name": "Линда Хэмилтон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/7FNn9Z5xkRS9EFbGL2tpmpph9xV.jpg"
-        },
-        {
-          "name": "Пол Уинфилд",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/6NLUJEFJCJ2Hog1ZOz4K2iyDvMZ.jpg"
-        }
-      ],
-      "frames": [
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ahUaAgnkFu7QlBh5h4LCNeaSurV.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dH6m8iWJEPIFoyQaZiuo9Ih7kpA.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/zwhcwvr3kOAlw1JdyIXeVK4Mq6u.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/y9stt4d6ykDOgfRaQz2DgjzHthX.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/kS9CUyPHKlLIOlmxFUMCT0gfqlN.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/5UWSlNEQxJkkDpxaEP86VDklV5M.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/9KJPBz0P9HJHkpirGEOoezcGvUi.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/kOss0WsFNOZ4RD4Np8SZi0O7xF.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/bLGQKK1YA0D9rAU1G782lfGt9Vd.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/4T7AizDnNLr2RcDLIZk32ZDVLYg.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/40Dnz5mmoGi23JK1QvoiInQ7bKc.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/iGJMIbk5uq8M3tvyKLgvuj95tbh.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/57CZzZJWU6371IhQVlPiko9mWgi.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/6dpnthrofbqWmvapUyvqCrkdHG.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/i7daFKSzZ8AV86Dv0OsO2jtjWQw.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/aWbdNl1vh5XaRtDAdihuCNiPTHL.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/m5NBQr83KRQEWaFQ24q4JVneHLG.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/XPJNIpF4mqgO1dF8jTQvtFi4q0.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xqTmPBNTcSwyIM6jFZl2Ph8O1k4.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/2s5Z8S3u5TUIPAzoCfrz48mexF9.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/frRgceSRbdhjjS7lPBUafqOYIOW.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gGgTsbuRSpcpCKbtbQblHJZrit1.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/59LW9Ef7ieU65cV9ezzWoy21Go3.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/bb7kTWymRDFwihXs3r5Rosg9a0G.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yY5srYsKx5B2PXhW2f9aqQd4dXG.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/rHgXGjYkel0nZ35tPpCsQ4q4d2N.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/3LbZ8qEds89nVQb6MNfrwnSjSZ4.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/8sgykguMwUUDOxgmJTeTUSQ3YnT.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/a2qyYMv2mdWig88LmY0cCuPRe41.jpg"
-      ],
-      "director": {
-        "name": "Джеймс Кэмерон",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/2Hh4Jos62luf90CCglP5K32qaWO.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=uA4k5Vc5jFc",
-      "ageRating": "16+",
-      "keywords": "man vs machine, artificial intelligence (a.i.), saving the world, laser gun, cyborg",
-      "userAvatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-600x600.png",
-      "collection": "Терминатор (Коллекция)",
-      "id": 69,
-      "dateRequested": "15.09.2026 07:59",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "reviewUrl": ""
-    }
-  ],
-  "streamelements": [
-    {
-      "title": "Доктор Хаус",
-      "requestedSeason": 1,
-      "requestedEpisodes": 4,
-      "year": "2004",
-      "type": "Сериал",
-      "tmdbId": 1408,
-      "kinopoiskId": "178710",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/178710/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "runtime": "44 мин",
-      "genres": "драма",
-      "studios": "🟢 Universal Television, 🟢 Bad Hat Harry Productions, 🟢 Heel & Toe Films, 🟢 Shore Z Productions",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "8.565",
-      "overview": "Сериал рассказывает о команде врачей, которые должны правильно поставить диагноз пациенту и спасти его. Возглавляет команду доктор Грегори Хаус, который ходит с тростью после того, как его мышечный инфаркт в правой ноге слишком поздно правильно диагностировали. Как врач Хаус просто гений, но сам не отличается проникновенностью в общении с больными и с удовольствием избегает их, если только есть возможность. Он сам всё время проводит в борьбе с собственной болью, а трость в его руке только подчеркивает его жесткую, ядовитую манеру общения. Порой его поведение можно назвать почти бесчеловечным, и при этом он прекрасный врач, обладающий нетипичным умом и безупречным инстинктом, что снискало ему глубокое уважение. Будучи инфекционистом, он ещё и замечательный диагност, который любит разгадывать медицинские загадки, чтобы спасти кому-то жизнь. Если бы все было по его воле, то Хаус лечил бы больных не выходя из своего кабинета.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/hXoGcvNOeWZkxbaitu7ZvEM0hQJ.jpg",
-      "tagline": "Уже лучше?",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-      "cast": [
-        {
-          "name": "Хью Лори",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/akArncggHnusP5jxzMBKmJDRrMo.jpg"
-        },
-        {
-          "name": "Роберт Шон Леонард",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/jXehZM0AWLJ2OIz4o0jFtHEzcMI.jpg"
-        },
-        {
-          "name": "Омар Эппс",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/iURSiniuHrfOCtjVMAw9HKxJh6z.jpg"
-        },
-        {
-          "name": "Джесси Спенсер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/nFqghuc1WaM6HxYZYc86A06wJbC.jpg"
-        }
-      ],
-      "director": {
-        "name": "Дэвид Шор",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/5xVWN3KCGtGjGkEIrHqHrx8UikG.jpg"
-      },
-      "trailer": "",
-      "ageRating": "TV-14",
-      "keywords": "medicine, drug addiction, misanthrophy, hospital, doctor",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/74a96970-cd03-4ca5-89ce-92d8b04813df-profile_image-600x600.png",
-      "collection": "",
-      "seasons": "8",
-      "episodes": "176",
-      "tvStatus": "Ended",
-      "id": 61,
-      "dateRequested": "03.09.2026 19:59",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Схватка",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "1995",
-      "type": "Фильм",
-      "tmdbId": 949,
-      "kinopoiskId": "571",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/571/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "reviewUrl": "",
-      "runtime": "2 ч 51 мин",
-      "genres": "криминал, драма, боевик",
-      "studios": "🔴 Warner Bros. Pictures | 🟢 Regency Enterprises, 🟢 Forward Pass",
-      "budget": "60.000.000 $",
-      "revenue": "187.400.000 $",
-      "tmdbRating": "7.944",
-      "overview": "Нил МакКоли - один из лучших преступников Лос-Анджелеса. Ему противостоит лучший детектив Винсент Ханна. Две сильнейшие команды сходятся друг против друга в смертельной схватке.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/7gptuyzW0HZkVDXpF1y1enaKNNb.jpg",
-      "tagline": "Криминальная сага Лос-Анджелеса",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/xKsnZDERG1dk95wuZ5q9iks3OL3.jpg",
-      "cast": [
-        {
-          "name": "Аль Пачино",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
-        },
-        {
-          "name": "Роберт Де Ниро",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
-        },
-        {
-          "name": "Вэл Килмер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/j2bJH6rxZkJJt8tHsBFMOxIVZdE.jpg"
-        },
-        {
-          "name": "Джон Войт",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/bmfwKaLxUt4qck2UJgm2maWVMTR.jpg"
-        }
-      ],
-      "director": {
-        "name": "Michael Mann",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kEYrCk6y6siUOxUlMD2KyFuRBQK.jpg"
-      },
-      "trailer": "https://www.youtube.com/watch?v=mf1rP-wqJp4",
-      "ageRating": "18+",
-      "keywords": "robbery, chase, gangster, obsession, detective",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/74a96970-cd03-4ca5-89ce-92d8b04813df-profile_image-600x600.png",
-      "collection": "Схватка (Коллекция)",
-      "id": 66,
-      "dateRequested": "05.09.2026 11:25",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Решающая схватка",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "2011",
-      "type": "Фильм",
-      "tmdbId": 52421,
-      "kinopoiskId": "617043",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/617043/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "reviewUrl": "",
-      "runtime": "1 ч 51 мин",
-      "genres": "боевик, драма",
-      "studios": "🟢 Bidangil Pictures, 🟢 Sidus",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "6.542",
-      "overview": "Китайская Маньчжурия, 1619 год. Шел 11-й год правления короля Чосона Кванхэ-гуна. После жестокого сражения, которое больше походило на кровавую бойню, трое военных — генерал армии Чосона, командир подразделения и рядовой — покинули поле битвы до конца боя, чтобы остаться в живых. По дороге домой всех трёх застает жестокая пурга. И единственным спасением для них оказался постоялый двор, в котором останавливались купцы, торговавшие между Чосоном и Минь.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/8mXw7ORi2YwTZvLJU24aagApFGE.jpg",
-      "tagline": "",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/afHABoWG7rmZJYbKqIKBmDRyisd.jpg",
-      "cast": [
-        {
-          "name": "Пак Хи-сун",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/s2SSzvlsSfCPP5EXhCoWUr8970F.jpg"
-        },
-        {
-          "name": "진구",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/jL0bhHE8vIEomP1Zdz3a0ryXXgk.jpg"
-        },
-        {
-          "name": "최일화",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/rprN9L7E6sKym1JYbLrgwac2aqj.jpg"
-        },
-        {
-          "name": "Чан Хи Джин",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kHoM8wW7IDpTfyfB0ohXCBgzobi.jpg"
-        }
-      ],
-      "director": {
-        "name": "박훈정",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/sIfrrVBKzaNE4K84NJ46GLggszn.jpg"
-      },
-      "trailer": "",
-      "ageRating": "Нет данных",
-      "keywords": "joseon dynasty (1392–1910), chinese invasion of korea",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/74a96970-cd03-4ca5-89ce-92d8b04813df-profile_image-600x600.png",
-      "collection": "",
-      "id": 67,
-      "dateRequested": "05.09.2026 11:26",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    }
-  ],
-  "moobot": [
-    {
-      "title": "Сверхъестественное",
-      "requestedSeason": 1,
-      "requestedEpisodes": 6,
-      "year": "2005",
-      "type": "Сериал",
-      "tmdbId": 1622,
-      "kinopoiskId": "178707",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/178707/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "runtime": "45 мин",
-      "genres": "драма, детектив, НФ и Фэнтези",
-      "studios": "🔴 Warner Bros. Television | 🟢 Kripke Enterprises, 🟢 Supernatural Pictures, 🟢 Wonderland Sound and Vision",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "8.314",
-      "overview": "Сериал рассказывает о приключениях братьев Сэма и Дина Винчестеров, которые путешествуют по Соединённым Штатам на чёрном автомобиле Chevrolet Impala 1967 года, расследуют паранормальные явления, многие из которых основаны на американских городских легендах и фольклоре, и сражаются с порождениями зла, такими как демоны и призраки.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/hvO99pEfSBxF55clgs8r4mpRzr.jpg",
-      "tagline": "«Небесная справедливость в действии»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/ro0tlgnsco4SwbdAgmscLkSlMSL.jpg",
-      "cast": [
-        {
-          "name": "Джаред Падалеки",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/dTV5ImKP5uIdFShiG3VFbbjLFWo.jpg"
-        },
-        {
-          "name": "Дженсен Эклс",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/xgOAHqDiqdZCF1BhfHaeLrd47ki.jpg"
-        },
-        {
-          "name": "Миша Коллинз",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/szigprnenokR4yOpELIB2rj1Er2.jpg"
-        }
-      ],
-      "director": {
-        "name": "Эрик Крипке",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/dd7EgfOEKPqQxWtBfAvjYZahbSc.jpg"
-      },
-      "trailer": "",
-      "ageRating": "TV-14",
-      "keywords": "angel, witch, monster, exorcism, supernatural",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/663db70b-80e7-424b-a54f-ed88f7ac9355-profile_image-600x600.png",
-      "collection": "",
-      "seasons": "15",
-      "episodes": "327",
-      "tvStatus": "Ended",
-      "id": 63,
-      "dateRequested": "03.09.2026 21:11",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Solo Leveling: Поднятие уровня в одиночку",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "2024",
-      "type": "Аниме",
-      "tmdbId": 127532,
-      "kinopoiskId": "",
-      "kinopoiskUrl": "",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "reviewUrl": "",
-      "runtime": "24 мин",
-      "genres": "мультфильм, Боевик и Приключения, НФ и Фэнтези",
-      "studios": "🟢 A-1 Pictures, 🟢 Aniplex, 🟢 Netmarble, 🟢 D&C Media, 🟢 Kakao piccoma, 🟢 Crunchyroll, 🟢 Crunchyroll",
-      "budget": "Нет данных",
-      "revenue": "Нет данных",
-      "tmdbRating": "8.681",
-      "overview": "10 лет назад открылись врата в другой мир, где людям дозволено убивать монстров. Так появились охотники, преследующие и уничтожающие тварей. Но не каждому из них суждено повысить свой уровень и стать сильнее. Сон Джин-у был охотником низшего E-ранга, у которого не было ни единого шанса продвинуться по ранговой лестнице, пока однажды он случайно не очутился в подземелье D-ранга. Чуть не погибнув от рук чудовищ, Джин-у открывает секрет повышения уровня.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/8u56LKz0An8xa9YaFtkxsDKc5N5.jpg",
-      "tagline": "Раньше он был самым слабым.",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/xMNH87maNLt9n2bMDYeI6db5VFm.jpg",
-      "cast": [
-        {
-          "name": "Тайто Бан",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/pSExEOVmjAujKUyJJJSxC1WEzOM.jpg"
-        },
-        {
-          "name": "Гэнта Накамура",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/bl3pu2fsaNfHqnZQSDugY4V1CE0.jpg"
-        },
-        {
-          "name": "Харуна Микава",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/nsrFjmDDzo4FDMhxyvuVk4mPEH3.jpg"
-        },
-        {
-          "name": "Рэина Уэда",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/2WV61uVU7y6XGYqNHLMpP0sApdu.jpg"
-        }
-      ],
-      "director": {
-        "name": "Нет данных",
-        "photo": "https://via.placeholder.com/185x278?text=No+Photo"
-      },
-      "trailer": "",
-      "ageRating": "TV-14",
-      "keywords": "magic, survival, combat, super power, hunting",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/663db70b-80e7-424b-a54f-ed88f7ac9355-profile_image-600x600.png",
-      "collection": "",
-      "seasons": "1",
-      "episodes": "25",
-      "tvStatus": "Ended",
-      "id": 65,
-      "dateRequested": "05.09.2026 11:07",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
-    },
-    {
-      "title": "Железная схватка",
-      "requestedSeason": 0,
-      "requestedEpisodes": 0,
-      "year": "2015",
-      "type": "Фильм",
-      "tmdbId": 240483,
-      "kinopoiskId": "656838",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/656838/",
-      "altPoster": "",
-      "postUrl": "",
-      "tgRecordUrl": "",
-      "boostyUrl": "",
-      "youtubeUrl": "",
-      "reviewUrl": "",
-      "runtime": "1 ч 30 мин",
-      "genres": "фантастика, приключения, боевик",
-      "studios": "🟢 Umbra Telegraph Pictures, 🟢 BFI, 🟢 Northern Ireland Screen, 🟢 Pinewood Studios, 🟢 British Film Company, 🟢 Tempo Productions",
-      "budget": "21.000.000 $",
-      "revenue": "Нет данных",
-      "tmdbRating": "4.821",
-      "overview": "Роботы из далекой Галактики захватили Землю. Лондон разрушен, люди живут в постоянном страхе. Выжившим запрещено покидать свои дома. Каждому человеку вмонтирован чип, который в случае неповиновения может превратить его в горстку пепла. И лишь группа молодых друзей решается бросить вызов инопланетным захватчикам и уничтожить необъятный корабль, заслоняющий горизонт вот уже долгие годы.",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/n9zyjUoTkcxWPC2osR2AdblPza1.jpg",
-      "tagline": "«Поклонись своим новым повелителям»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/t0eapHW6Be3oH5uXVVDMfJ5aeqf.jpg",
-      "cast": [
-        {
-          "name": "Бен Кингсли",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/k3Dmu49B2akwDvgqy52MOxznI59.jpg"
-        },
-        {
-          "name": "Джиллиан Андерсон",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/3Ny8ZYahb33vpqNEPNCE2IOXPew.jpg"
-        },
-        {
-          "name": "Каллэн МакОлифф",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/prb72bUO481G2Kxk55dD0LLnCAj.jpg"
-        },
-        {
-          "name": "Элла Хант",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/obPoK7SkPqpNGm4RdyyKbEdprT6.jpg"
-        }
-      ],
-      "director": {
-        "name": "Jon Wright",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/tVQDp9hsGO1XUR4y5Gr4ZJZOMoJ.jpg"
-      },
-      "trailer": "",
-      "ageRating": "PG-13",
-      "keywords": "invasion, robot",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/663db70b-80e7-424b-a54f-ed88f7ac9355-profile_image-600x600.png",
-      "collection": "",
-      "id": 68,
-      "dateRequested": "05.09.2026 11:26",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false
     }
   ],
   "Mira_Noire": [
