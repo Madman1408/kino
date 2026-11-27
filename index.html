@@ -228,6 +228,15 @@
         .badges-container { display: flex; align-items: center; gap: 8px; margin: 2px 0; flex-wrap: wrap; }
         .content-type-badge { background: var(--mint-main); color: var(--bg-deep); padding: 3px 10px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; font-family: var(--font-text); border-radius: 12px; box-shadow: 0 2px 8px rgba(92, 242, 138, 0.3); }
         .outline-badge, .tmdb-badge { border: 1px solid rgba(92, 242, 138, 0.5); color: var(--mint-light); padding: 3px 10px; font-size: 11px; font-weight: 700; background: rgba(92, 242, 138, 0.05); border-radius: 12px; font-family: var(--font-text); letter-spacing: 0.5px; text-decoration: none; }
+		.kp-link-badge {
+            display: inline-flex; align-items: center; gap: 4px;
+            cursor: pointer; transition: all 0.25s ease;
+        }
+        .kp-link-badge:hover {
+            background: #ff6b00; border-color: #ff6b00; color: #130f1c;
+            box-shadow: 0 0 12px rgba(255, 107, 0, 0.55); transform: translateY(-1px);
+        }
+
 
         .top-rank-badge {
             background: linear-gradient(135deg, rgba(255, 215, 0, 0.22) 0%, rgba(255, 165, 0, 0.16) 100%) !important;
@@ -1092,6 +1101,10 @@
         const r = parseInt(movie.topRank, 10);
         return (!isNaN(r) && r > 0) ? r : 0;
     }
+	function formatTmdbRating(val) {
+        const num = parseFloat(String(val || '').replace(',', '.'));
+        return isNaN(num) ? escapeHTML(val) : num.toFixed(1);
+    }
 
     window.handlePosterError = function(img) { img.onerror = null; img.src = fallbackPoster; };
 
@@ -1325,7 +1338,7 @@
                     scoreMarkup = `<span class="top-item-score" style="color:${rColor}; border-color:${rColor};">⭐ ${escapeHTML(m.ourRating)}</span>`;
                 }
             } else if (m.tmdbRating) {
-                scoreMarkup = `<span class="top-item-score" style="font-size: 11px; opacity: 0.85;">TMDB ${escapeHTML(m.tmdbRating)}</span>`;
+                scoreMarkup = `<span class="top-item-score" style="font-size: 11px; opacity: 0.85;">TMDB ${formatTmdbRating(m.tmdbRating)}</span>`;
             }
 
             return `
@@ -1452,13 +1465,30 @@
         return new Date(dmy[2], dmy[1] - 1, dmy[0]).getTime();
     }
 
+    function filterStreamerQueue() {
+        if (!currentStreamerNick) return;
+        const uSel = document.getElementById('userFilter');
+        const sSel = document.getElementById('sortSelect');
+        if (uSel) {
+            const matchOpt = Array.from(uSel.options).find(o => o.value.replace('@', '').trim() === currentStreamerNick.toLowerCase());
+            if (matchOpt) uSel.value = matchOpt.value;
+        }
+        if (sSel) sSel.value = 'waiting';
+        applyFilters();
+    }
+
     function renderStatsBar() {
         const bar = document.getElementById('statsBar');
         if (!bar || rawMoviesData.length === 0) return;
 
+        const streamerLower = currentStreamerNick ? currentStreamerNick.toLowerCase() : '';
+        const isStreamerOrder = (m) => streamerLower !== '' && (m.requestedBy || '').replace('@', '').trim().toLowerCase() === streamerLower;
+
         const total = rawMoviesData.length;
         const watching = rawMoviesData.filter(m => m.isWatching === true && !isFinishedStatus(m.status)).length;
-        const inQueue = rawMoviesData.filter(m => isQueueStatus(m)).length;
+        const allQueued = rawMoviesData.filter(m => isQueueStatus(m));
+        const inQueueStreamer = allQueued.filter(m => isStreamerOrder(m)).length;
+        const inQueueViewers = allQueued.length - inQueueStreamer;
         const watched = rawMoviesData.filter(m => m.status === 'Смотрели').length;
         const dropped = rawMoviesData.filter(m => isDroppedStatus(m.status)).length;
         const inTop = rawMoviesData.filter(m => m.isTop === true).length;
@@ -1467,10 +1497,15 @@
         if (watching > 0) {
             html += `<span class="stat-pill" style="border-color: rgba(255, 215, 0, 0.35);">👀 Смотрим: <strong style="color: #ffd700;">${watching}</strong></span>`;
         }
-        html += `
-            <span class="stat-pill">📌 В очереди: <strong>${inQueue}</strong></span>
-            <span class="stat-pill">🍿 Смотрели: <strong>${watched}</strong></span>
-        `;
+        if (inQueueViewers > 0) {
+            html += `<span class="stat-pill">📌 В очереди: <strong>${inQueueViewers}</strong></span>`;
+        }
+        if (inQueueStreamer > 0) {
+            html += `<span class="stat-pill" style="border-color: rgba(255, 143, 163, 0.45); cursor: pointer;" onclick="filterStreamerQueue()" title="Показать очередь от ${escapeHTML(currentStreamerNick)}">💖 От стримера: <strong style="color: var(--cute-pink);">${inQueueStreamer}</strong></span>`;
+        }
+        if (watched > 0) {
+            html += `<span class="stat-pill">🍿 Смотрели: <strong>${watched}</strong></span>`;
+        }
         if (dropped > 0) {
             html += `<span class="stat-pill" style="border-color: rgba(255, 74, 74, 0.4);">🛑 Брошено: <strong style="color: #ff6b6b;">${dropped}</strong></span>`;
         }
@@ -1767,10 +1802,13 @@
 
             const watchedDateHTML = watchedDetails ? `<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 8px;">${watchedDetails}</div>` : '';
 
-            const tmdbBadge = movie.tmdbRating ? `<span class="tmdb-badge">TMDB ${escapeHTML(movie.tmdbRating)}</span>` : '';
+            const tmdbBadge = movie.tmdbRating ? `<span class="tmdb-badge">TMDB ${formatTmdbRating(movie.tmdbRating)}</span>` : '';
             const ageRating = (movie.ageRating && movie.ageRating !== "Нет данных") ? `<span class="outline-badge">${escapeHTML(movie.ageRating)}</span>` : '';
-            const idBadgeVal = movie.tmdbId ? `TMDB: ${movie.tmdbId}` : (movie.kinopoiskId ? `КП: ${movie.kinopoiskId}` : '');
-            const idBadge = idBadgeVal ? `<span class="outline-badge">${idBadgeVal}</span>` : '';
+            const tmdbIdBadge = movie.tmdbId ? `<span class="outline-badge">TMDB: ${escapeHTML(movie.tmdbId)}</span>` : '';
+            const kpIdBadge = movie.kinopoiskId
+                ? `<a href="${escapeHTML(movie.kinopoiskUrl || `https://www.kinopoisk.ru/film/${movie.kinopoiskId}/`)}" target="_blank" rel="noopener noreferrer" class="outline-badge kp-link-badge" onclick="event.stopPropagation();" title="Открыть на Кинопоиске">КП: ${escapeHTML(movie.kinopoiskId)}</a>`
+                : '';
+            const idBadge = `${tmdbIdBadge} ${kpIdBadge}`.trim();
 
             let displayType = escapeHTML(movie.type || 'Фильм');
             if (displayType.toLowerCase() === 'мультфильм') displayType = 'Мульт';
@@ -2146,10 +2184,13 @@
         if (movie.runtime && movie.runtime !== "Неизвестно" && movie.runtime !== "Нет данных") {
             badgesTopRow += `<span class="outline-badge">${escapeHTML(movie.runtime)}</span>`;
         }
-        if (movie.tmdbRating) badgesTopRow += `<span class="tmdb-badge">TMDB ${escapeHTML(movie.tmdbRating)}</span>`;
+        if (movie.tmdbRating) badgesTopRow += `<span class="tmdb-badge">TMDB ${formatTmdbRating(movie.tmdbRating)}</span>`;
         if (movie.ageRating && movie.ageRating !== "Нет данных") badgesTopRow += `<span class="outline-badge">${escapeHTML(movie.ageRating)}</span>`;
         if (movie.tmdbId) badgesTopRow += `<span class="outline-badge">TMDB: ${movie.tmdbId}</span>`;
-        if (movie.kinopoiskId) badgesTopRow += `<span class="outline-badge">КП: ${movie.kinopoiskId}</span>`;
+        if (movie.kinopoiskId) {
+            const kpHref = movie.kinopoiskUrl || `https://www.kinopoisk.ru/film/${movie.kinopoiskId}/`;
+            badgesTopRow += `<a href="${escapeHTML(kpHref)}" target="_blank" rel="noopener noreferrer" class="outline-badge kp-link-badge" onclick="event.stopPropagation();" title="Открыть на Кинопоиске">КП: ${escapeHTML(movie.kinopoiskId)}</a>`;
+        }
 
         const tgIconModal = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>`;
         const playIconModal = `<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`;
