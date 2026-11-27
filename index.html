@@ -1465,15 +1465,32 @@
         return new Date(dmy[2], dmy[1] - 1, dmy[0]).getTime();
     }
 
+    let streamerFilterBackup = null;
+
     function filterStreamerQueue() {
         if (!currentStreamerNick) return;
         const uSel = document.getElementById('userFilter');
         const sSel = document.getElementById('sortSelect');
-        if (uSel) {
-            const matchOpt = Array.from(uSel.options).find(o => o.value.replace('@', '').trim() === currentStreamerNick.toLowerCase());
-            if (matchOpt) uSel.value = matchOpt.value;
+        if (!uSel || !sSel) return;
+
+        const streamerLower = currentStreamerNick.toLowerCase();
+        const matchOpt = Array.from(uSel.options).find(o => o.value.replace('@', '').trim().toLowerCase() === streamerLower);
+        const queueOpt = Array.from(sSel.options).find(o => o.value === 'waiting' || o.value === 'queue' || o.textContent.toLowerCase().includes('очереди'));
+
+        const targetUserVal = matchOpt ? matchOpt.value : null;
+        const targetSortVal = queueOpt ? queueOpt.value : sSel.value;
+        const isAlreadyActive = targetUserVal && uSel.value === targetUserVal && sSel.value === targetSortVal;
+
+        if (isAlreadyActive) {
+            const defaultSort = sSel.querySelector('option[value="order"]') ? 'order' : sSel.options[0].value;
+            uSel.value = streamerFilterBackup ? streamerFilterBackup.user : 'all';
+            sSel.value = streamerFilterBackup ? streamerFilterBackup.sort : defaultSort;
+            streamerFilterBackup = null;
+        } else {
+            streamerFilterBackup = { user: uSel.value, sort: sSel.value };
+            if (targetUserVal) uSel.value = targetUserVal;
+            sSel.value = targetSortVal;
         }
-        if (sSel) sSel.value = 'waiting';
         applyFilters();
     }
 
