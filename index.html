@@ -1224,10 +1224,18 @@
     };
 
     window.getMediaButtonHtml = function(movie, baseKey, label, cssClass, svgIcon, styleType) {
-        let parts = [];
-        if (movie[baseKey]) parts.push({ part: 1, url: movie[baseKey] });
-        let i = 2;
-        while (movie[baseKey + i]) { parts.push({ part: i, url: movie[baseKey + i] }); i++; }
+        const rx = new RegExp('^' + baseKey + '(\\d*)$', 'i');
+        const rawParts = [];
+        for (const key of Object.keys(movie || {})) {
+            const m = key.match(rx);
+            if (!m) continue;
+            const url = String(movie[key] || '').trim();
+            if (!url) continue;
+            const num = m[1] ? parseInt(m[1], 10) : 1;
+            rawParts.push({ num: isNaN(num) ? Number.MAX_SAFE_INTEGER : num, url });
+        }
+        rawParts.sort((a, b) => a.num - b.num);
+        const parts = rawParts.map((item, idx) => ({ part: idx + 1, url: item.url }));
         if (parts.length === 0) return '';
 
         const safeTitle = escapeHTML(movie.title || 'Фильм').replace(/'/g, "\\'").replace(/"/g, '&quot;');
@@ -1865,7 +1873,7 @@
             const episodesHTML = epsCount > 0 ? `<div class="date-badge" style="margin-top: 8px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${getEpisodeWord(epsCount)}</div>` : '';
 
             const hasReview = hasVisibleReview(movie);
-            let tgButtonHTML = getMediaButtonHtml(movie, 'postUrl', hasReview ? 'ТГ ОТЗЫВ' : 'ТГ ПОСТ', 'tg-post', tgIcon, 'table');
+            let tgButtonHTML = getMediaButtonHtml(movie, 'postUrl', 'ТГ ПОСТ', 'tg-post', tgIcon, 'table');
             if (!hasReview && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
                 tgButtonHTML += `<a href="${movie.reviewUrl}" target="_blank" class="tg-link-btn review-link" style="margin-top: 4px;" onclick="event.stopPropagation();" title="Читать отзыв в Telegram">${tgIcon} ТГ ОТЗЫВ</a>`;
             }
@@ -2007,16 +2015,16 @@
                 ? `<img src="${movie.userAvatar}" loading="lazy" class="card-user-avatar" alt="">`
                 : `<div class="card-user-avatar" style="background-color: ${userColor}; border-color: ${userColor}; color: var(--bg-deep); font-weight: 900;">${getInitials(cleanNick)}</div>`;
 
-            let tgBtnMarkup = getMediaButtonHtml(movie, 'postUrl', hasVisibleReview(movie) ? 'Отзыв в Telegram' : 'Пост в Telegram', 'tg-post', tgIconGrid, 'grid');
+            let tgBtnMarkup = getMediaButtonHtml(movie, 'postUrl', 'Пост в Telegram', 'tg-post', tgIconGrid, 'grid');
             let tgReviewBtnMarkup = (!hasVisibleReview(movie) && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) ? `
-                <a href="${movie.reviewUrl}" target="_blank" class="card-tg-btn" onclick="event.stopPropagation();" title="Читать отзыв в Telegram" style="color: var(--warm-star); border-color: rgba(252,232,161,0.5);">
+                <a href="${movie.reviewUrl}" target="_blank" class="card-tg-btn review-link" onclick="event.stopPropagation();" title="Читать отзыв в Telegram" style="color: var(--warm-star); border-color: rgba(252,232,161,0.5);">
                     ${tgIconGrid}
                 </a>` : '';
 
             const hasBannedStudios = movie.studios && movie.studios.includes('🔴');
             const bannedDotMarkup = hasBannedStudios ? `
-                <div title="Запрещенная студия!" style="background: rgba(19, 15, 28, 0.85); border: 1px solid rgba(255, 71, 87, 0.4); padding: 6px; border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: 0;">
-                    <div style="width: 14px; height: 14px; background-color: #ff4757; border-radius: 50%; box-shadow: 0 0 8px rgba(255, 71, 87, 0.8);"></div>
+                <div class="card-banned-btn" title="Запрещенная студия!" style="background: rgba(19, 15, 28, 0.85); border: 1px solid rgba(255, 71, 87, 0.4); padding: 6px; border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: 0;">
+                    <div class="banned-dot" style="width: 14px; height: 14px; background-color: #ff4757; border-radius: 50%; box-shadow: 0 0 8px rgba(255, 71, 87, 0.8);"></div>
                 </div>` : '';
 
             let displayType = escapeHTML(movie.type || 'Фильм');
@@ -2219,7 +2227,7 @@
             badgesBottomRow += `<a href="https://kinomix.web.app/movie/${movie.kinopoiskId}" target="_blank" class="watch-online-btn" style="margin-left: 0;" onclick="event.stopPropagation();">Смотреть Онлайн</a>`;
         }
 
-        badgesBottomRow += getMediaButtonHtml(movie, 'postUrl', hasVisibleReview(movie) ? 'ТГ ОТЗЫВ' : 'ТГ ПОСТ', 'tg-post', tgIconModal, 'modal');
+        badgesBottomRow += getMediaButtonHtml(movie, 'postUrl', 'ТГ ПОСТ', 'tg-post', tgIconModal, 'modal');
         if (!hasVisibleReview(movie) && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
             badgesBottomRow += `<a href="${movie.reviewUrl}" target="_blank" class="outline-badge tg-modal-badge review-link" onclick="event.stopPropagation();" title="Перейти к отзыву">${tgIconModal} ТГ ОТЗЫВ</a>`;
         }
