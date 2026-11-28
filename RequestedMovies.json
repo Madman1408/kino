@@ -517,7 +517,7 @@
       "collection": "",
       "id": 50,
       "dateRequested": "07.08.2026 15:43",
-      "status": "В очереди",
+      "status": "Смотрели",
       "ourRating": "10",
       "cried": true,
       "isAuction": true,
@@ -530,7 +530,8 @@
       "isMarvel": true,
       "isBanned": true,
       "requestedSeason": 0,
-      "requestedEpisodes": 0
+      "requestedEpisodes": 0,
+      "dateWatched": "28.11.2026 20:01"
     }
   ],
   "cherteya": [
