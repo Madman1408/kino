@@ -2366,7 +2366,7 @@
             dirHtml = `<div class="modal-crew-group"><div class="grid-label">Творец</div><div class="crew-card director"><img src="${getSafePhoto(movie.director.photo)}" loading="lazy" alt=""><span>${escapeHTML(movie.director.name)}</span></div></div>`;
         }
         if (Array.isArray(movie.cast) && movie.cast.length > 0) {
-            castHtml = `<div class="modal-crew-group"><div class="grid-label">Лица</div><div class="modal-crew-list">${movie.cast.map(a => `<div class="crew-card"><img src="${getSafePhoto(a.photo)}" loading="lazy" alt=""><span>${escapeHTML(a.name || '')}</span></div>`).join('')}</div></div>`;
+            castHtml = `<div class="modal-crew-group"><div class="grid-label">Состав</div><div class="modal-crew-list">${movie.cast.map(a => `<div class="crew-card"><img src="${getSafePhoto(a.photo)}" loading="lazy" alt=""><span>${escapeHTML(a.name || '')}</span></div>`).join('')}</div></div>`;
         }
         document.getElementById('modalCrewSection').innerHTML = dirHtml + castHtml;
         document.getElementById('modalStudios').textContent = movie.studios === "Нет данных" || !movie.studios ? "Архив скрыт" : movie.studios;
