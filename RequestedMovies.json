@@ -312,10 +312,21 @@
       "collection": "",
       "id": 57,
       "dateRequested": "19.08.2026 15:15",
-      "status": "Не смотрели",
+      "status": "В очереди",
       "ourRating": "Без оценки",
       "cried": false,
-      "isAuction": false
+      "isAuction": false,
+      "isWatching": false,
+      "isTop": false,
+      "topRank": 0,
+      "showReviewText": false,
+      "isTheme": false,
+      "isMarvel": false,
+      "isBanned": false,
+      "requestedSeason": 0,
+      "requestedEpisodes": 0,
+      "postUrl": "https://t.me/cherteyart/802",
+      "tgRecordUrl": "https://t.me/cherteyart/802"
     }
   ],
   "bazar_gure": [
