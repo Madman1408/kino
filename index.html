@@ -1866,7 +1866,7 @@
 
             const hasReview = hasVisibleReview(movie);
             let tgButtonHTML = getMediaButtonHtml(movie, 'postUrl', hasReview ? 'ТГ ОТЗЫВ' : 'ТГ ПОСТ', 'tg-post', tgIcon, 'table');
-            if (movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
+            if (!hasReview && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
                 tgButtonHTML += `<a href="${movie.reviewUrl}" target="_blank" class="tg-link-btn review-link" style="margin-top: 4px;" onclick="event.stopPropagation();" title="Читать отзыв в Telegram">${tgIcon} ТГ ОТЗЫВ</a>`;
             }
 
@@ -2008,7 +2008,7 @@
                 : `<div class="card-user-avatar" style="background-color: ${userColor}; border-color: ${userColor}; color: var(--bg-deep); font-weight: 900;">${getInitials(cleanNick)}</div>`;
 
             let tgBtnMarkup = getMediaButtonHtml(movie, 'postUrl', hasVisibleReview(movie) ? 'Отзыв в Telegram' : 'Пост в Telegram', 'tg-post', tgIconGrid, 'grid');
-            let tgReviewBtnMarkup = (movie.reviewUrl && movie.reviewUrl !== movie.postUrl) ? `
+            let tgReviewBtnMarkup = (!hasVisibleReview(movie) && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) ? `
                 <a href="${movie.reviewUrl}" target="_blank" class="card-tg-btn" onclick="event.stopPropagation();" title="Читать отзыв в Telegram" style="color: var(--warm-star); border-color: rgba(252,232,161,0.5);">
                     ${tgIconGrid}
                 </a>` : '';
@@ -2220,7 +2220,7 @@
         }
 
         badgesBottomRow += getMediaButtonHtml(movie, 'postUrl', hasVisibleReview(movie) ? 'ТГ ОТЗЫВ' : 'ТГ ПОСТ', 'tg-post', tgIconModal, 'modal');
-        if (movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
+        if (!hasVisibleReview(movie) && movie.reviewUrl && movie.reviewUrl !== movie.postUrl) {
             badgesBottomRow += `<a href="${movie.reviewUrl}" target="_blank" class="outline-badge tg-modal-badge review-link" onclick="event.stopPropagation();" title="Перейти к отзыву">${tgIconModal} ТГ ОТЗЫВ</a>`;
         }
 
