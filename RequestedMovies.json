@@ -161,10 +161,20 @@
       "collection": "",
       "id": 50,
       "dateRequested": "07.08.2026 15:43",
-      "status": "Не смотрели",
+      "status": "В очереди",
       "ourRating": "Без оценки",
       "cried": false,
-      "isAuction": false
+      "isAuction": false,
+      "isWatching": false,
+      "isTop": true,
+      "topRank": 1,
+      "reviewText": "Хороший фильм",
+      "showReviewText": true,
+      "isTheme": false,
+      "isMarvel": false,
+      "isBanned": false,
+      "requestedSeason": 0,
+      "requestedEpisodes": 0
     },
     {
       "title": "Игры разума",
