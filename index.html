@@ -1574,6 +1574,22 @@
                 if (bkBtn) bkBtn.href = meta.listsUrl;
             }
 
+            if (Array.isArray(meta.hiddenSortFilters) && meta.hiddenSortFilters.length > 0) {
+                const hiddenSet = new Set(meta.hiddenSortFilters.map(s => String(s).trim().toLowerCase()));
+                const sSel = document.getElementById('sortSelect');
+                if (sSel) {
+                    Array.from(sSel.options).forEach(opt => {
+                        if (opt.value !== 'order' && hiddenSet.has(opt.value.toLowerCase())) {
+                            opt.remove();
+                        }
+                    });
+                    if (!Array.from(sSel.options).some(o => o.value === sSel.value)) {
+                        sSel.value = 'order';
+                        localStorage.setItem('movieSortMode', 'order');
+                    }
+                }
+            }
+
             loadCreatorAvatars(currentStreamerNick);
 
             if (Array.isArray(data)) {
@@ -2376,10 +2392,10 @@
             : `<div class="req-avatar" style="width:32px; height:32px; font-size:14px; border-width:2px; background-color: ${userColor}; border-color: ${userColor}; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-right:10px; color:var(--bg-deep); font-weight:800;">${getInitials(cleanNick)}</div>`;
 
         let reqInner = `<div class="modal-requester-link hover-active" onclick="window.open('https://twitch.tv/${cleanNick}', '_blank')" style="display:flex; align-items:center; margin-bottom: 8px;">${avatarMarkup}<span class="name-text">${cleanNick}</span></div>`;
-        if (movie.isAuction) reqInner += `<div class="modal-grid-box" style="margin-top: 0; margin-bottom: 6px; color: var(--warm-star); border-color: var(--warm-star); background: rgba(34, 24, 54, 0.9); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 800;">✦ Аукцион ✦</div>`;
-        if (movie.requestedSeason > 0) reqInner += `<div class="modal-grid-box" style="margin-top: 0; margin-bottom: 6px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${movie.requestedSeason} сезон</div>`;
+        if (movie.isAuction) reqInner += `<div class="modal-grid-box tag-auction" style="margin-top: 0; margin-bottom: 6px; color: var(--warm-star); border-color: var(--warm-star); background: rgba(34, 24, 54, 0.9); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 800;">✦ Аукцион ✦</div>`;
+        if (movie.requestedSeason > 0) reqInner += `<div class="modal-grid-box tag-season" style="margin-top: 0; margin-bottom: 6px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${movie.requestedSeason} сезон</div>`;
         const epsCount = movie.requestedEpisodes || 0;
-        if (epsCount > 0) reqInner += `<div class="modal-grid-box" style="margin-top: 0; color: #fff; border-color: var(--mint-main); font-size: 13px;">${getEpisodeWord(epsCount)}</div>`;
+        if (epsCount > 0) reqInner += `<div class="modal-grid-box tag-season" style="margin-top: 0; color: #fff; border-color: var(--mint-main); font-size: 13px;">${getEpisodeWord(epsCount)}</div>`;
         document.getElementById('modalRequesterBlock').innerHTML = reqInner;
 
         let dirHtml = '', castHtml = '';
