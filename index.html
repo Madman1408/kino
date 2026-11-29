@@ -1453,6 +1453,16 @@
         return `hsl(${hue}, 80%, 65%)`;
     }
 
+    function getRatingTier(val) {
+        const n = parseFloat(String(val || '').replace(',', '.'));
+        if (isNaN(n)) return 'mid';
+        if (n === 1000) return 'legend';
+        if (n >= 8.5) return 'great';
+        if (n >= 7) return 'good';
+        if (n >= 5) return 'mid';
+        return 'low';
+    }
+
     function getInitials(name) { return (name || '??').replace('@', '').trim().substring(0, 1).toUpperCase(); }
 
     function getEpisodeWord(count) {
@@ -1813,19 +1823,20 @@
             }
 
             if (isFinished && movie.ourRating && movie.ourRating !== "Без оценки") {
-                const parsedRating = parseFloat(movie.ourRating);
+                const parsedRating = parseFloat(String(movie.ourRating).replace(',', '.'));
+                const rTier = getRatingTier(movie.ourRating);
                 if (parsedRating === 1000) {
-                    watchedDetails += `<div class="date-badge legendary-badge" style="margin-top: 0; width: fit-content; flex-direction: column; gap: 2px; padding: 4px 14px; line-height: 1.1;"><span style="font-size: 10px; text-transform: uppercase; opacity: 0.9;">Наша Оценка:</span><span style="font-size: 16px;">1000</span></div>`;
+                    watchedDetails += `<div class="date-badge our-rating-badge legendary-badge" data-tier="legend" style="margin-top: 0; width: fit-content; flex-direction: column; gap: 2px; padding: 4px 14px; line-height: 1.1;"><span class="rating-label" style="font-size: 10px; text-transform: uppercase; opacity: 0.9;">Наша Оценка:</span><span class="rating-val" style="font-size: 16px;">1000</span></div>`;
                 } else {
                     const rColor = getRatingColor(movie.ourRating);
-                    watchedDetails += `<div class="date-badge" style="margin-top: 0; width: fit-content; color: ${rColor}; border-color: ${rColor}; box-shadow: 0 0 10px rgba(0,0,0,0.5); padding: 4px 10px; flex-direction: column; gap: 2px; line-height: 1.1;"><span style="font-size: 10px; text-transform: uppercase; opacity: 0.85;">Наша Оценка:</span><span style="font-size: 15px; font-weight: 900;">${escapeHTML(movie.ourRating)}</span></div>`;
+                    watchedDetails += `<div class="date-badge our-rating-badge" data-tier="${rTier}" style="margin-top: 0; width: fit-content; color: ${rColor}; border-color: ${rColor}; box-shadow: 0 0 10px rgba(0,0,0,0.5); padding: 4px 10px; flex-direction: column; gap: 2px; line-height: 1.1;"><span class="rating-label" style="font-size: 10px; text-transform: uppercase; opacity: 0.85;">Наша Оценка:</span><span class="rating-val" style="font-size: 15px; font-weight: 900;">${escapeHTML(movie.ourRating)}</span></div>`;
                 }
             }
 
-            if (movie.cried) watchedDetails += `<div class="date-badge" style="margin-top: 0; width: fit-content; font-family: var(--font-text); font-size: 13px; padding: 3px 13px 3px 10px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="var(--mint-light)" stroke="var(--mint-light)" stroke-width="1"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
-            if (movie.isTheme) watchedDetails += `<div class="date-badge" style="margin-top: 0; width: fit-content; background: #9b59b6; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(155, 89, 182, 0.4); padding: 3px 7px 4px 7px;">Тем. неделя</div>`;
-            if (movie.isMarvel) watchedDetails += `<div class="date-badge" style="margin-top: 0; width: fit-content; background: #e62429; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(230, 36, 41, 0.4);">🦸‍♂️ MARVEL</div>`;
-            if (movie.isBanned) watchedDetails += `<div class="date-badge" style="margin-top: 0; width: fit-content; background: #e74c3c; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(231, 76, 60, 0.4); padding: 4px 10px;">Получили БАН</div>`;
+            if (movie.cried) watchedDetails += `<div class="date-badge tag-cried" style="margin-top: 0; width: fit-content; font-family: var(--font-text); font-size: 13px; padding: 3px 13px 3px 10px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="var(--mint-light)" stroke="var(--mint-light)" stroke-width="1"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
+            if (movie.isTheme) watchedDetails += `<div class="date-badge tag-theme" style="margin-top: 0; width: fit-content; background: #9b59b6; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(155, 89, 182, 0.4); padding: 3px 7px 4px 7px;">Тем. неделя</div>`;
+            if (movie.isMarvel) watchedDetails += `<div class="date-badge tag-marvel" style="margin-top: 0; width: fit-content; background: #e62429; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(230, 36, 41, 0.4);">🦸‍♂️ MARVEL</div>`;
+            if (movie.isBanned) watchedDetails += `<div class="date-badge tag-banned" style="margin-top: 0; width: fit-content; background: #e74c3c; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 0 10px rgba(231, 76, 60, 0.4); padding: 4px 10px;">Получили БАН</div>`;
 
             const watchedDateHTML = watchedDetails ? `<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 8px;">${watchedDetails}</div>` : '';
 
@@ -1867,10 +1878,10 @@
                 ? `<img src="${movie.userAvatar}" loading="lazy" class="req-avatar" alt="">`
                 : `<div class="req-avatar" style="background-color: ${userColor}; border-color: ${userColor};">${getInitials(cleanNick)}</div>`;
 
-            const auctionHTML = movie.isAuction ? `<div class="date-badge" style="margin-top: 8px; color: var(--warm-star); border-color: var(--warm-star); background: rgba(34, 24, 54, 0.9); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 800;">✦ Аукцион ✦</div>` : '';
-            const seasonHTML = movie.requestedSeason > 0 ? `<div class="date-badge" style="margin-top: 8px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${movie.requestedSeason} сезон</div>` : '';
+            const auctionHTML = movie.isAuction ? `<div class="date-badge tag-auction" style="margin-top: 8px; color: var(--warm-star); border-color: var(--warm-star); background: rgba(34, 24, 54, 0.9); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 800;">✦ Аукцион ✦</div>` : '';
+            const seasonHTML = movie.requestedSeason > 0 ? `<div class="date-badge tag-season" style="margin-top: 8px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${movie.requestedSeason} сезон</div>` : '';
             const epsCount = movie.requestedEpisodes || 0;
-            const episodesHTML = epsCount > 0 ? `<div class="date-badge" style="margin-top: 8px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${getEpisodeWord(epsCount)}</div>` : '';
+            const episodesHTML = epsCount > 0 ? `<div class="date-badge tag-season" style="margin-top: 8px; color: #fff; border-color: var(--mint-main); font-size: 13px;">${getEpisodeWord(epsCount)}</div>` : '';
 
             const hasReview = hasVisibleReview(movie);
             let tgButtonHTML = getMediaButtonHtml(movie, 'postUrl', 'ТГ ПОСТ', 'tg-post', tgIcon, 'table');
@@ -1995,21 +2006,22 @@
 
             if (isFinished && movie.ourRating && movie.ourRating !== "Без оценки") {
                 const rColor = getRatingColor(movie.ourRating);
-                if (parseFloat(movie.ourRating) === 1000) {
-                    bottomBadges += `<div class="card-mini-badge rating legendary-badge">Оценка: 1000</div>`;
+                const rTier = getRatingTier(movie.ourRating);
+                if (parseFloat(String(movie.ourRating).replace(',', '.')) === 1000) {
+                    bottomBadges += `<div class="card-mini-badge rating our-rating-badge legendary-badge" data-tier="legend"><span class="rating-label">Оценка: </span><span class="rating-val">1000</span></div>`;
                 } else {
-                    bottomBadges += `<div class="card-mini-badge rating" style="color: ${rColor}; border-color: ${rColor};">Оценка: ${escapeHTML(movie.ourRating)}</div>`;
+                    bottomBadges += `<div class="card-mini-badge rating our-rating-badge" data-tier="${rTier}" style="color: ${rColor}; border-color: ${rColor};"><span class="rating-label">Оценка: </span><span class="rating-val">${escapeHTML(movie.ourRating)}</span></div>`;
                 }
             }
-            if (movie.isAuction) bottomBadges += `<div class="card-mini-badge auction">✦ АУК ✦</div>`;
-            if (movie.isTheme) bottomBadges += `<div class="card-mini-badge" style="color: #fff; background: rgba(155, 89, 182, 0.85); border-color: #9b59b6; padding: 2px 4px 2px 7px;">Тем.Нед.</div>`;
-            if (movie.isMarvel) bottomBadges += `<div class="card-mini-badge" style="color: #fff; background: rgba(230, 36, 41, 0.85); border-color: #e62429;">🦸‍♂️ MARVEL</div>`;
-            if (movie.cried) bottomBadges += `<div class="card-mini-badge cried"><svg width="14" height="14" viewBox="0 0 24 24" fill="#a0c4ff" stroke="#a0c4ff" stroke-width="1"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
-            if (movie.isBanned) bottomBadges += `<div class="card-mini-badge" style="color: #fff; background: rgba(231, 76, 60, 0.85); border-color: #e74c3c; padding: 1px 8px 1px 4px;">🚫 БАН</div>`;
+            if (movie.isAuction) bottomBadges += `<div class="card-mini-badge auction tag-auction">✦ АУК ✦</div>`;
+            if (movie.isTheme) bottomBadges += `<div class="card-mini-badge tag-theme" style="color: #fff; background: rgba(155, 89, 182, 0.85); border-color: #9b59b6; padding: 2px 4px 2px 7px;">Тем.Нед.</div>`;
+            if (movie.isMarvel) bottomBadges += `<div class="card-mini-badge tag-marvel" style="color: #fff; background: rgba(230, 36, 41, 0.85); border-color: #e62429;">🦸‍♂️ MARVEL</div>`;
+            if (movie.cried) bottomBadges += `<div class="card-mini-badge cried tag-cried"><svg width="14" height="14" viewBox="0 0 24 24" fill="#a0c4ff" stroke="#a0c4ff" stroke-width="1"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
+            if (movie.isBanned) bottomBadges += `<div class="card-mini-badge tag-banned" style="color: #fff; background: rgba(231, 76, 60, 0.85); border-color: #e74c3c; padding: 1px 8px 1px 4px;">🚫 БАН</div>`;
 
             const epsCount = movie.requestedEpisodes || 0;
-            if (epsCount > 0) bottomBadges += `<div class="card-mini-badge" style="color: #fff; border-color: var(--mint-main);">${getEpisodeWord(epsCount)}</div>`;
-            if (movie.requestedSeason && movie.requestedSeason > 0) bottomBadges += `<div class="card-mini-badge" style="color: #fff; border-color: var(--mint-main);">СЕЗОН ${movie.requestedSeason}</div>`;
+            if (epsCount > 0) bottomBadges += `<div class="card-mini-badge tag-season" style="color: #fff; border-color: var(--mint-main);">${getEpisodeWord(epsCount)}</div>`;
+            if (movie.requestedSeason && movie.requestedSeason > 0) bottomBadges += `<div class="card-mini-badge tag-season" style="color: #fff; border-color: var(--mint-main);">СЕЗОН ${movie.requestedSeason}</div>`;
 
             let avatarMarkup = movie.userAvatar && movie.userAvatar.startsWith('http')
                 ? `<img src="${movie.userAvatar}" loading="lazy" class="card-user-avatar" alt="">`
@@ -2307,18 +2319,19 @@
         }
 
         if (isFinished && movie.ourRating && movie.ourRating !== "Без оценки") {
-            const parsedRating = parseFloat(movie.ourRating);
+            const parsedRating = parseFloat(String(movie.ourRating).replace(',', '.'));
+            const rTier = getRatingTier(movie.ourRating);
             if (parsedRating === 1000) {
-                tagsHtml += `<div class="modal-grid-box legendary-badge" style="margin-top: 0; padding: 4px 16px;"><span style="font-size: 10px; text-transform: uppercase; opacity: 0.9; margin-right: 4px;">Оценка:</span><span style="font-size: 16px;">1000</span></div>`;
+                tagsHtml += `<div class="modal-grid-box our-rating-badge legendary-badge" data-tier="legend" style="margin-top: 0; padding: 4px 16px;"><span class="rating-label" style="font-size: 10px; text-transform: uppercase; opacity: 0.9; margin-right: 4px;">Оценка:</span><span class="rating-val" style="font-size: 16px;">1000</span></div>`;
             } else {
                 const rColor = getRatingColor(movie.ourRating);
-                tagsHtml += `<div class="modal-grid-box" style="margin-top: 0; color: ${rColor}; border-color: ${rColor}; padding: 5px 8px;">Наша Оценка: ${escapeHTML(movie.ourRating)}</div>`;
+                tagsHtml += `<div class="modal-grid-box our-rating-badge" data-tier="${rTier}" style="margin-top: 0; color: ${rColor}; border-color: ${rColor}; padding: 5px 8px;"><span class="rating-label">Наша Оценка: </span><span class="rating-val">${escapeHTML(movie.ourRating)}</span></div>`;
             }
         }
-        if (movie.cried) tagsHtml += `<div class="modal-grid-box" style="margin-top: 0; gap: 1px; padding: 4px 7px 4px 5px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="var(--mint-light)" stroke="var(--mint-light)" stroke-width="1" style="margin-right: 4px;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
-        if (movie.isTheme) tagsHtml += `<div class="modal-grid-box" style="margin-top: 0; color: #fff; border-color: #9b59b6; background: rgba(155, 89, 182, 0.2); padding: 4px 9px 5px 8px;">Тем. неделя</div>`;
-        if (movie.isMarvel) tagsHtml += `<div class="modal-grid-box" style="margin-top: 0; color: #fff; border-color: #e62429; background: rgba(230, 36, 41, 0.2);">🦸‍♂️ MARVEL</div>`;
-        if (movie.isBanned) tagsHtml += `<div class="modal-grid-box" style="margin-top: 0; color: #fff; border-color: #e74c3c; background: rgba(231, 76, 60, 0.2); font-size: 13px; padding: 4px 10px 5px 7px;">🚫 Получили БАН</div>`;
+        if (movie.cried) tagsHtml += `<div class="modal-grid-box tag-cried" style="margin-top: 0; gap: 1px; padding: 4px 7px 4px 5px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="var(--mint-light)" stroke="var(--mint-light)" stroke-width="1" style="margin-right: 4px;"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg> Слёзы</div>`;
+        if (movie.isTheme) tagsHtml += `<div class="modal-grid-box tag-theme" style="margin-top: 0; color: #fff; border-color: #9b59b6; background: rgba(155, 89, 182, 0.2); padding: 4px 9px 5px 8px;">Тем. неделя</div>`;
+        if (movie.isMarvel) tagsHtml += `<div class="modal-grid-box tag-marvel" style="margin-top: 0; color: #fff; border-color: #e62429; background: rgba(230, 36, 41, 0.2);">🦸‍♂️ MARVEL</div>`;
+        if (movie.isBanned) tagsHtml += `<div class="modal-grid-box tag-banned" style="margin-top: 0; color: #fff; border-color: #e74c3c; background: rgba(231, 76, 60, 0.2); font-size: 13px; padding: 4px 10px 5px 7px;">🚫 Получили БАН</div>`;
 
         const tagsCol = document.getElementById('modalTagsColumn');
         if (tagsHtml === '') {
